@@ -391,6 +391,10 @@ if (
       empresa_id,
       horas
     `)
+    .eq(
+      "facturada",
+      false
+    )
     .gte(
       "fecha",
       inicioMes
